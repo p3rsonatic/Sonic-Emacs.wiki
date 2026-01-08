@@ -4,7 +4,7 @@ Just put the init.el in your emacs config folder, wherever and whatever it is. I
 
 ** Directories 
 
-- For the TARDIS logo to appear in the dashboard put the image in your home folder, #+BEGIN_SRC like so ~/tardis.png #+END_SRC
-- For the org folder I set it to src_elisp{ ~/Documents/org-notes }
+- For the TARDIS logo to appear in the dashboard put the image in your home folder, like so =~/tardis.png=
+- For the org folder I set it to =~/Documents/org-notes=
 
 If you want to change the directories locations just change it in the config. 
