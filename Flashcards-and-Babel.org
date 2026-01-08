@@ -1,0 +1,33 @@
+* Anki import
+
+Anki can import .txt files, and this will be the whole basis of this idea
+
+you should add one or more =#key:value= in your files as per reference (https://docs.ankiweb.net/importing/text-files.html) for example:
+
+#+begin_src org :eval never-export
+
+#separator Pipe
+#tag medicine
+#deck anatomy
+#html true
+
+what is the organ that pumps blood?|heart
+# this is a comment
+# next line is a cloze
+The organ that filters blood is {{c1::kidney}}.
+
+Kidney filters {{c1::blood}} and reabsorbs {{c2::electrolytes}} through {{c3::pumps}}.
+
+What does this C code do?<br><pre><code>int x = 5;
+printf("%d", x);</code></pre>	Prints 5
+
+
+<img src="myimage.jpg">
+
+#+end_src
+
+This text can be put in an org babel code block and tangled into a .txt file that can be imported in anki into flashcards, clozes, etc. Note that media should be in collection.media folder.
+
+* Find out more
+
+https://docs.ankiweb.net/importing/text-files.html
