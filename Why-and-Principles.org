@@ -1,0 +1,15 @@
+* About my preferences
+
+Disclaimer: I am not a hardcore emacs user, nor do I know proper elisp
+
+I dislike configuring many things but I like some "power user" software. I am the type of person that uses GNOME because I hate configuring window managers and the type, I believe it has reasonable defaults and just works, requiring low maintenance.
+
+This configuration aims to be rather concise but support many types of generalized work, what attracted me the most was org mode and its flexibility of exportation and text first philosophy. I am a user of logseq for quick notes, and was impressed by org roam, which is really similar, I believe web representations are more precise than hierarchical ones like tree yet it also grows exponentially complex, so some "interfaces" like a mix of tree with web can ease navigation while having precise representation.
+
+Though there are no packages about it in my config, I will recommend a workflow of org babel mixed with anki flashcards and LaTeX, I think it is optimal for many types of learning and writing.
+
+Some values I prioritize:
+* minimum distraction, so optional treebar
+* low maintenance, so good documentation, use of built-in features, tradeoff of some friction for less packages and no rebindings
+* ease of use, so GUI on, autocompletion and command discovery
+* versatility and composability, therefore support for many workflows while also being easily expandable
