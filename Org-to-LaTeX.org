@@ -18,16 +18,18 @@ an asterisk is equivalent to a part, two asterisks is equivalent to a chapter, t
 
 ** Pure LaTeX blocks
 If you want to write pure LaTeX create such block:
+#+begin_src org :eval never-export
+#+BEGIN_EXPORT latex
 
-=#+BEGIN_EXPORT latex=
+\begin{multicols}{2}
 
-=\begin{multicols}{2}=
-
-=#+END_EXPORT=
+#+END_EXPORT
+#+end_src
 
 ** Image example
 
 If you want to add an image you can do it like this: (the preferred size for me is usually \linewidth or 1in to 3in)
-
+#+begin_src org :eval never-export
 \includegraphics[width=\linewidth]{anatomy_1.png} \\
 \textit{Kidney, external and internal features}
+#+end_src
