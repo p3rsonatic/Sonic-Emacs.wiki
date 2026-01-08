@@ -1,0 +1,27 @@
+** Quickstart
+
+add these to the beginning of your document so LaTeX can prepare things like title, author, etc:
+
+=#+TITLE: Document Title=
+
+=#+AUTHOR: Author Name=
+
+=#+DATE: 2026=
+
+=#+LATEX_CLASS: custom-book=
+
+** Headings
+
+I use the book class for its abundance of headings, such as part and chapter.
+
+an asterisk is equivalent to a part, two asterisks is equivalent to a chapter, three asterisks is equivalent to a section, and so on.
+=* chapter name= = =\chapter{chapter name}=
+
+** Pure LaTeX blocks
+If you want to write pure LaTeX create such block:
+
+=#+BEGIN_EXPORT latex=
+
+=\begin{multicols}{2}=
+
+=#+END_EXPORT=
