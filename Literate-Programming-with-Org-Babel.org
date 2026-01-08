@@ -49,4 +49,4 @@ This code block ran without any issues and outputed "Hello World!".
 
 Output:
 
-<img width="948" height="841" alt="Screenshot From 2025-12-19 07-53-59" src="https://github.com/user-attachments/assets/4142f738-a0b7-4179-b6c9-9b985a5a9c68" />
+[[https://github.com/user-attachments/assets/4142f738-a0b7-4179-b6c9-9b985a5a9c68]]
