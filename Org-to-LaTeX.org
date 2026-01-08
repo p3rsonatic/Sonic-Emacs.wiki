@@ -2,13 +2,12 @@
 
 add these to the beginning of your document so LaTeX can prepare things like title, author, etc:
 
-=#+TITLE: Document Title=
-
-=#+AUTHOR: Author Name=
-
-=#+DATE: 2026=
-
-=#+LATEX_CLASS: custom-book=
+#+begin_src org :eval never-export
+#+TITLE: Document Title
+#+AUTHOR: Author Name
+#+DATE: 2026
+#+LATEX_CLASS: custom-book
+#+end_src
 
 ** Headings
 
