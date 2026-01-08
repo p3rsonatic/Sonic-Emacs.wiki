@@ -13,3 +13,5 @@ Some values I prioritize:
 - low maintenance, so good documentation, use of built-in features, tradeoff of some friction for less packages and no rebindings
 - ease of use, so GUI on, autocompletion and command discovery
 - versatility and composability, therefore support for many workflows while also being easily expandable
+
+I would say this Emacs config is more of a knowledge engine or (word play) Integrated Learning Environment than an IDE or text editor
