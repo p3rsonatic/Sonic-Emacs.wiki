@@ -1,0 +1,10 @@
+* Installation
+
+Just put the init.el in your emacs config folder, wherever and whatever it is. In my case it is /.emacs.d
+
+** Directories 
+
+- For the TARDIS logo to appear in the dashboard put the image in your home folder, like so = ~/tardis.png =
+- For the org folder I set it to = ~/Documents/org-notes =
+
+If you want to change the directories locations just change it in the config. 
