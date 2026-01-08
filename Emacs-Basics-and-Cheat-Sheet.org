@@ -1,0 +1,63 @@
+** File managing
+- C-x C-f open/create a file
+- C-x C-s save current file
+- C-x C-w save as
+
+** Marking and editing text
+- C-SPC Set mark at cursor
+- C-g Cancel selection
+- M-w Copy
+- C-y Paste
+- C-w Cut
+- C-/ Undo
+
+** Dired
+- Starting dired: M-x dired
+- n(next) and p(previous) and enter for navigation
+- C copy
+- D delete
+- R rename or move
+- + create directory
+- g refresh
+- q quit
+
+** Eshell
+
+- M-x eshell Open eshell
+
+** Buffers
+
+- C-x C-b List buffers (you can also run M-x ibuffer)
+- C-x k - kill buffer
+- C-x left or right - previous or next buffer
+
+** Windows (Splits)
+
+- C-x 2 Split window vertically
+- C-x 3 Split window horizontally
+- C-x o Switch between windows
+- C-x 0 close current window
+
+** Frames (Windows in GUI)
+
+- C-x 5 2 create new frame
+- C-x 5 0 close current frame
+- C-x 5 o switch to other frame
+
+** Navigation
+- C-a / C-e Start / end of line
+- M-< / M-> Start / end of file
+- C-s / C-r Search forward backward
+
+** Extra
+- C-g cancels any command
+- M-x runs any command by name
+- C-h starts help system
+- C-h k then a key shows what it does
+- C-x C-c Quit Emacs
+
+
+** MELPA
+Install MELPA (package manager)
+- M-x package-refresh-contents
+- M-x list-packages
