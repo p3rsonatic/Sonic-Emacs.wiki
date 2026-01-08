@@ -1,0 +1,10 @@
+* Manipulating Nodes
+
+Imagine a constellation or web, every star or knot is a node, an org file which you can link to other org files, creating a straight line bridging those two nodes.
+
+Cheat sheet:
+- =M-x org-roam-node-insert= will create a new node if you type your desired node's name and press enter, or if you already have a node and are in an org file, you can select the already existing node to link it to the org file.
+- =M-x org-roam-node-find= will show all your nodes, so you can navigate them
+- =M-x org-roam-ui-open= will open org roam ui so you can view the web/constellation
+- Pay attention that a node has an ID (identifier) which is used to link nodes, also it has a hashtags, like =#+TITLE= to set the node's title, author, date, etc. Think of it as metadata.
+- I strongly advise you to create a TODO node, so you can link any To Do's in any org node to the TODO node, so you can view all your TODO's in the TODO node like a tag.
