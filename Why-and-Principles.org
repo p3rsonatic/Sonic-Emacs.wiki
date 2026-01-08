@@ -9,7 +9,7 @@ This configuration aims to be rather concise but support many types of generaliz
 Though there are no packages about it in my config, I will recommend a workflow of org babel mixed with anki flashcards and LaTeX, I think it is optimal for many types of learning and writing.
 
 Some values I prioritize:
-* minimum distraction, so optional treebar
-* low maintenance, so good documentation, use of built-in features, tradeoff of some friction for less packages and no rebindings
-* ease of use, so GUI on, autocompletion and command discovery
-* versatility and composability, therefore support for many workflows while also being easily expandable
+- minimum distraction, so optional treebar
+- low maintenance, so good documentation, use of built-in features, tradeoff of some friction for less packages and no rebindings
+- ease of use, so GUI on, autocompletion and command discovery
+- versatility and composability, therefore support for many workflows while also being easily expandable
