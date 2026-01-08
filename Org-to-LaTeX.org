@@ -18,6 +18,7 @@ an asterisk is equivalent to a part, two asterisks is equivalent to a chapter, t
 
 ** Pure LaTeX blocks
 If you want to write pure LaTeX create such block:
+
 =#+BEGIN_EXPORT latex=
 
 =\begin{multicols}{2}=
