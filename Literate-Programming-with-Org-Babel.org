@@ -1,0 +1,52 @@
+** Warning
+
+If you do not know literate programming you probably should check Donald Knuth's paper, it is only 15 pages and defines what it is
+
+** Org babel language support
+
+Note that babel may not have the language of your choice already toggled therefore run M-x customize-variable org-babel-load-languages and add the language(s) of your choice
+
+** Tangle
+
+In a regular .org file you can add a code block and set its header to specify the file to tangle the code to: (ignore the \, I just put it there so the code block would show)
+
+#+begin_src org :eval never-export
+
+\#+begin_src python :tangle my_script.py
+print("Hello from Org!")
+\#+end_src
+
+#+end_src
+
+- To execute the code you run C-c C-c inside the code block
+- To edit in a native buffer (to have LSP support for example) run C-c ' then run C-c ' again to save it
+- To Tangle (the process of extracting code blocks into a standalone source file) add: :tangle filename.py to the header of the block:
+- Then press C-c C-v t to generate the file
+
+** Weave
+
+- Just like the org to LaTeX use, to Weave (exporting file to document) you should run the export dispatcher =C-c= =C-e= press =l= then =p= to export to PDF Example code (ignore the \, again):
+
+#+begin_src org :eval never-export
+* K&R Literate Programming Guide Test
+
+Test code - A Hello World! in C 
+
+\#+begin_src C :exports both
+  #include <stdio.h>
+
+  int main (void) {
+  printf ("Hello World!\n");
+  }
+\#+end_src
+
+\#+RESULTS:
+: Hello World!
+
+This code block ran without any issues and outputed "Hello World!".
+
+#+end_src
+
+Output:
+
+<img width="948" height="841" alt="Screenshot From 2025-12-19 07-53-59" src="https://github.com/user-attachments/assets/4142f738-a0b7-4179-b6c9-9b985a5a9c68" />
