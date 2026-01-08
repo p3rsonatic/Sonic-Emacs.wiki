@@ -1,0 +1,4 @@
+* Sonic Emacs Wiki
+
+Welcome to the Sonic-Emacs wiki! This wiki aims to document the configuration, its reasons and preferences, also a recommended workflow intended for it.
+
