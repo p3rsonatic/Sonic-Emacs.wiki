@@ -25,3 +25,10 @@ If you want to write pure LaTeX create such block:
 =\begin{multicols}{2}=
 
 =#+END_EXPORT=
+
+** Image example
+
+If you want to add an image you can do it like this: (the preferred size for me is usually \linewidth or 1in to 3in)
+
+=\includegraphics[width=\linewidth]{anatomy_1.png} \\=
+=\textit{Kidney, external and internal features}=
