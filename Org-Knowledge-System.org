@@ -8,3 +8,4 @@ Cheat sheet:
 - =M-x org-roam-ui-open= will open org roam ui so you can view the web/constellation
 - Pay attention that a node has an ID (identifier) which is used to link nodes, also it has a hashtags, like =#+TITLE= to set the node's title, author, date, etc. Think of it as metadata.
 - I strongly advise you to create a TODO node, so you can link any To Do's in any org node to the TODO node, so you can view all your TODO's in the TODO node like a tag.
+- You can "capture" a day by running =M-x org-roam-dailies-capture-date= , it will create an org node for that day
