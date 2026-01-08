@@ -32,3 +32,7 @@ If you want to add an image you can do it like this: (the preferred size for me 
 \includegraphics[width=\linewidth]{anatomy_1.png} \\
 \textit{Kidney, external and internal features}
 #+end_src
+
+** Exporting
+
+Run the export dispatcher =C-c C-e= press =l= then =l= to export to LaTeX
