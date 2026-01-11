@@ -2,27 +2,19 @@
 
 Anki can import .txt files, and this will be the whole basis of this idea
 
-you should add one or more =#key:value= in your files as per reference (https://docs.ankiweb.net/importing/text-files.html) for example:
+you should add one or more =#key:value= in your files as per reference (https://docs.ankiweb.net/importing/text-files.html), also a card is a a line, so you cannot format text by creating a new line (to make it more readable instead of adding a new line I separated with spaces), for example:
 
 #+begin_src org :eval never-export
 
-#separator Pipe
-#tag medicine
-#deck anatomy
-#html true
+#separator:Pipe
+#html:true
+#notetype column:1
+#deck column:2
+#tags column:6
 
-what is the organ that pumps blood?|heart
-# this is a comment
-# next line is a cloze
-The organ that filters blood is {{c1::kidney}}.
+Basic |     test_deck |     this is the front <br>     <ul> <li>this is a list</li> <li>list</li> <li><u>underline</u></li></ul>     <ol> <li>this is a numbered list</li> <li><b>bold</b></li> <li><i>italic</i></li> </ol>     <div> [$] x = \frac{y}{z \times a} [/$] </div>     <div> <img src="Screenshot 2026-01-03 at 01-07-21 (20) nix os - YouTube.png"> </div>     the collection media folder is in /home/p3rsonatic-desktop/.var/app/net.ankiweb.Anki/data/Anki2/User 1/collection.media |     this is the back<br> |     this is a new field |     tag::1 tag_2
 
-Kidney filters {{c1::blood}} and reabsorbs {{c2::electrolytes}} through {{c3::pumps}}.
-
-What does this C code do?<br><pre><code>int x = 5;
-printf("%d", x);</code></pre>	Prints 5
-
-
-<img src="myimage.jpg">
+Cloze |     test_deck |     this a cloze note text&nbsp;{{c1::this is a cloze new card}} and this is a&nbsp;{{c1::cloze same card}}<br>this is another line |     this is the back extra |     tag_1 tag_2
 
 #+end_src
 
