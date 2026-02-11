@@ -9,6 +9,8 @@ add these to the beginning of your document so LaTeX can prepare things like tit
 #+LATEX_CLASS: custom-book
 #+end_src
 
+also install texlive, texlive-full or texlive-scheme-full (depends what distro you are), LuaLaTeX
+
 ** Headings
 
 I use the book class for its abundance of headings, such as part and chapter.
