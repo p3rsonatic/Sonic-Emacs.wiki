@@ -31,8 +31,10 @@ If you want to write pure LaTeX create such block:
 
 If you want to add an image you can do it like this: (the preferred size for me is usually \linewidth or 1in to 3in)
 #+begin_src org :eval never-export
-\includegraphics[width=\linewidth]{anatomy_1.png} \\
-\textit{Kidney, external and internal features}
+#+CAPTION: cranial nerves   
+#+NAME:   fig:cranial nerves   
+#+attr_latex: :width 3in
+[[~/path/to/file.jpg]]
 #+end_src
 
 ** Exporting
